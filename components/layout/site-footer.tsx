@@ -40,6 +40,14 @@ export function SiteFooter() {
               >
                 Call {PHONE_DISPLAY}
               </a>
+              <a
+                className="inline-flex items-center justify-center rounded-md border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-800 hover:bg-slate-100"
+                href="https://calendly.com/drjanduffy/15min?utm_source=eaglehillshomes&utm_medium=website&utm_campaign=book-a-call"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Book a call
+              </a>
               {gbpUrl ? (
                 <a
                   className="inline-flex items-center justify-center rounded-md border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-800 hover:bg-slate-100"
