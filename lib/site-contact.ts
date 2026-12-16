@@ -17,21 +17,8 @@ export const PHONE_E164 = "+17025001955";
 
 export const EMAIL = "drduffy@bhhsnv.com";
 
-export const OFFICE_ADDRESS_LINES = [
-  "8850 W. Sunset Blvd, Suite 200",
-  "Las Vegas, NV 89148",
-] as const;
-
-export const OFFICE_ADDRESS_SINGLE_LINE =
-  "8850 W. Sunset Blvd, Suite 200, Las Vegas, NV 89148";
-
 export const SERVICE_AREA_PRIMARY =
   "Summerlin and the greater Las Vegas Valley";
-
-/** Google Maps search / place link for Directions (replace with exact GBP place URL when available). */
-export const MAPS_DIRECTIONS_URL =
-  "https://www.google.com/maps/search/?api=1&query=" +
-  encodeURIComponent(OFFICE_ADDRESS_SINGLE_LINE);
 
 /** Profile link for entity sameAs + “Reviews” CTA (verify against live GBP). */
 export const AGENT_PROFILE_URL =

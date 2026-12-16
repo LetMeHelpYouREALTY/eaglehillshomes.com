@@ -65,10 +65,8 @@ export function getHomeJsonLd(): Record<string, unknown> {
 
   const officePostalAddress = {
     "@type": "PostalAddress",
-    streetAddress: "8850 W. Sunset Blvd, Suite 200",
     addressLocality: "Las Vegas",
     addressRegion: "NV",
-    postalCode: "89148",
     addressCountry: "US",
   };
 

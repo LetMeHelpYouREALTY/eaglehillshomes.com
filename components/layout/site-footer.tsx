@@ -5,8 +5,6 @@ import {
   EMAIL,
   getGoogleBusinessProfileUrl,
   LICENSE_ID,
-  MAPS_DIRECTIONS_URL,
-  OFFICE_ADDRESS_LINES,
   PHONE_DISPLAY,
   PHONE_E164,
   GOOGLE_REVIEWS_URL,
@@ -19,7 +17,7 @@ export function SiteFooter() {
   const gbpUrl = getGoogleBusinessProfileUrl();
 
   return (
-    <footer className="border-t border-slate-200 bg-slate-50">
+    <footer id="contact" className="border-t border-slate-200 bg-slate-50">
       <div className="mx-auto max-w-5xl px-6 py-12">
         <div className="grid gap-10 md:grid-cols-2">
           <div>
@@ -30,13 +28,6 @@ export function SiteFooter() {
             <p className="mt-1 text-slate-700">{AGENT_NAME}</p>
             <p className="text-sm text-slate-600">{BROKERAGE}</p>
             <p className="mt-2 text-sm text-slate-600">License {LICENSE_ID}</p>
-            <address className="mt-4 not-italic text-slate-700">
-              {OFFICE_ADDRESS_LINES.map((line) => (
-                <span key={line} className="block">
-                  {line}
-                </span>
-              ))}
-            </address>
           </div>
           <div className="flex flex-col gap-3">
             <p className="text-sm font-semibold uppercase tracking-wide text-slate-500">
@@ -48,14 +39,6 @@ export function SiteFooter() {
                 href={telHref}
               >
                 Call {PHONE_DISPLAY}
-              </a>
-              <a
-                className="inline-flex items-center justify-center rounded-md border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-800 hover:bg-slate-100"
-                href={MAPS_DIRECTIONS_URL}
-                rel="noopener noreferrer"
-                target="_blank"
-              >
-                Directions
               </a>
               {gbpUrl ? (
                 <a

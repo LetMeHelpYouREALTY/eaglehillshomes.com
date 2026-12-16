@@ -26,7 +26,7 @@ export default function NotFound() {
           href="/#contact"
           className="inline-flex rounded-md border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-800 hover:bg-slate-100"
         >
-          Office map &amp; contact
+          Contact
         </Link>
       </div>
     </main>

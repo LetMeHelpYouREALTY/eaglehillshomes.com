@@ -19,7 +19,6 @@ import { FEATURED_PROPERTY } from "@/lib/property-template";
 import {
   AGENT_NAME,
   BROKERAGE,
-  OFFICE_ADDRESS_SINGLE_LINE,
   SERVICE_AREA_PRIMARY,
   SITE_NAME,
   SITE_URL,
@@ -29,10 +28,6 @@ import { getFaqContent, getHomePageJsonLdWithListing } from "@/lib/schema";
 const REALSCOUT_OFFICE_LISTINGS_HTML =
   '<realscout-office-listings agent-encoded-id="QWdlbnQtMjI1MDUw" sort-order="PRICE_HIGH" listing-status="For Sale" property-types=",SFR" price-min="1000000" price-max="20000000"></realscout-office-listings>';
 
-const OFFICE_MAP_EMBED_SRC =
-  "https://www.google.com/maps?q=" +
-  encodeURIComponent(OFFICE_ADDRESS_SINGLE_LINE) +
-  "&output=embed";
 
 /** Read Cloudflare + listing env from Vercel on each request (Project → Settings → Environment Variables). */
 export const dynamic = "force-dynamic";
@@ -204,26 +199,6 @@ export default async function HomePage() {
             architectural guidelines can vary by phase—confirm material facts for the specific
             address you like, not just the neighborhood name.
           </p>
-        </section>
-
-        <section className="mt-14" id="contact" aria-labelledby="contact-heading">
-          <h2 id="contact-heading" className="text-2xl font-semibold text-slate-900">
-            Office map &amp; directions
-          </h2>
-          <p className="mt-3 text-slate-600">
-            Planning a private tour or listing consultation? Start with the map, then use the call,
-            directions, and reviews buttons in the site footer—NAP matches what we publish in
-            structured data for consistency across search and maps.
-          </p>
-          <div className="mt-6 overflow-hidden rounded-lg border border-slate-200 shadow-sm">
-            <iframe
-              title="Office location map"
-              className="h-72 w-full"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              src={OFFICE_MAP_EMBED_SRC}
-            />
-          </div>
         </section>
 
         <section className="mt-14" id="faq" aria-labelledby="faq-heading">
