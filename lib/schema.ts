@@ -28,11 +28,11 @@ const faqPairs: ReadonlyArray<{ question: string; answer: string }> = [
   {
     question: "What is the phone number for Eagle Hills real estate?",
     answer:
-      `Call ${AGENT_NAME} at ${PHONE_DISPLAY}—the same number shown in the site footer. Keep this aligned with your Google Business Profile so clients see one consistent phone on the web and on Maps.`,
+      `Call ${AGENT_NAME} at ${PHONE_DISPLAY}—the same number shown in the site footer.`,
   },
   {
     question: "What are your business hours?",
-    answer: `${BUSINESS_HOURS_CUSTOMER_COPY} If you are comparing hours on Google Maps, they should match what you see here—update your Google Business Profile if your team changes availability.`,
+    answer: BUSINESS_HOURS_CUSTOMER_COPY,
   },
   {
     question: "How do I search Eagle Hills homes for sale?",

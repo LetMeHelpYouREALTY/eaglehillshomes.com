@@ -7,7 +7,6 @@ import {
   LICENSE_ID,
   PHONE_DISPLAY,
   PHONE_E164,
-  GOOGLE_REVIEWS_URL,
   SITE_NAME,
 } from "@/lib/site-contact";
 
@@ -58,14 +57,6 @@ export function SiteFooter() {
                   Google Business Profile
                 </a>
               ) : null}
-              <a
-                className="inline-flex items-center justify-center rounded-md border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-800 hover:bg-slate-100"
-                href={GOOGLE_REVIEWS_URL}
-                rel="noopener noreferrer"
-                target="_blank"
-              >
-                View Google Reviews
-              </a>
               <a
                 className="inline-flex items-center justify-center rounded-md border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-800 hover:bg-slate-100"
                 href={mailHref}
